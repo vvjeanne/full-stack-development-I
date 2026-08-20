@@ -5,6 +5,7 @@ import { Trip } from '../../models/trip';
 
 @Component({
   selector: 'app-trip-card',
+  standalone: true,
   imports: [RouterLink, DatePipe],
   templateUrl: './trip-card.html',
   styleUrl: './trip-card.css'

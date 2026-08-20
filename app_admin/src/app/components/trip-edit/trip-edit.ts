@@ -6,6 +6,7 @@ import { TripService } from '../../services/trip';
 
 @Component({
   selector: 'app-trip-edit',
+  standalone: true,
   imports: [FormsModule],
   templateUrl: './trip-edit.html',
   styleUrl: './trip-edit.css'

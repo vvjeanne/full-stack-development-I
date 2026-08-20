@@ -8,7 +8,8 @@ import { authGuard } from './auth-guard';
 export const routes: Routes = [
   {
     path: '',
-    component: TripList
+    component: TripList,
+    canActivate: [authGuard]
   },
   {
     path: 'login',
